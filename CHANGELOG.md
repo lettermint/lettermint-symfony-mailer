@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.1 - 2026-12-02
+
+### What's Changed
+
+* chore(deps): bump actions/create-github-app-token from 3.2.0 to 3.3.0 by @dependabot[bot] in https://github.com/lettermint/lettermint-symfony-mailer/pull/13
+* ci: add a ci job that sums up the pull request checks by @bjarn in https://github.com/lettermint/lettermint-symfony-mailer/pull/16
+* chore(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0 by @dependabot[bot] in https://github.com/lettermint/lettermint-symfony-mailer/pull/14
+* ci: test PHP 8.4 against Symfony 8.1 instead of the unmaintained 8.0 by @bjarn in https://github.com/lettermint/lettermint-symfony-mailer/pull/17
+* chore(deps): bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.3 by @dependabot[bot] in https://github.com/lettermint/lettermint-symfony-mailer/pull/15
+* ci: turn off Composer's install blocking in CI by @bjarn in https://github.com/lettermint/lettermint-symfony-mailer/pull/18
+
+**Full Changelog**: https://github.com/lettermint/lettermint-symfony-mailer/compare/1.1.0...1.1.1
+
 ## 1.1.0 - 2026-10-11
 
 ### What's Changed
